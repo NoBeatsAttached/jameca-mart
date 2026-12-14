@@ -9,7 +9,7 @@ You're building the Unreal Engine 5 remake of JAMECA-MART on Isaiah's Windows PC
 - Keep the phone version working. People are actively playing it, so never break its saves.
 
 ## Decisions already made
-- **Third person**, realistic look, Unreal **5.9**, **C++** project named **JameecusMart** (module API macro `JAMEECUSMART_API`, project folder `Documents\Unreal Projects\JameecusMart`).
+- **Third person**, realistic look, Unreal **5.9**, **C++** project named **JameecusMart** (module API macro `JAMEECUSMART_API`, project folder `G:\UE_5.9\JAMEECUSMART`, repo cloned next to it at `G:\UE_5.9\jameca-mart`).
 - **Hybrid combat**, FF7 Remake style: real-time light/heavy attacks, dodge and lock-on. A quick menu slows time for skills and items. Keisha is an AI partner from Night 2.
 - Same story: 5 nights (Mon to Fri), day free-roam with objectives, bosses (Marcus, Lowrider Lou, Deacon, The Collector, Vance Sinclair), Swap Meet gear, street weapons dropped by armed enemies outside, SP-1200 side goal, Tia Rosa alley quest. See `Data/story.json`, `Data/enemies.json`, `Data/items_gear_skills.json`, `Data/npc_lines.json`.
 - World layout matches the phone maps (1 tile = 150 cm). `Scripts/build_greybox.py` builds the store, lot, alley and Florence Ave greybox with tagged actors (`Pickup_a`..`Pickup_H`, `Register`, `Loot`, `Door`, `BusStop`, `Talk_*`, `Taco_Truck`). Gameplay code should find interactables by these tags.
