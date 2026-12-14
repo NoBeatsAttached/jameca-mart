@@ -1,0 +1,470 @@
+{
+ "HOURS": [
+  "10:00 PM",
+  "11:00 PM",
+  "12:00 AM",
+  "1:00 AM",
+  "2:00 AM",
+  "3:00 AM",
+  "4:00 AM",
+  "5:00 AM",
+  "6:00 AM"
+ ],
+ "NIGHTS": [
+  {
+   "day": "MONDAY",
+   "d3": "MON",
+   "t": "Clocking In",
+   "boss": [
+    "marcus"
+   ],
+   "pool": [
+    [
+     "pete"
+    ],
+    [
+     "pete",
+     "pete"
+    ],
+    [
+     "loc"
+    ],
+    [
+     "steve"
+    ],
+    [
+     "jerome"
+    ],
+    [
+     "loc",
+     "pete"
+    ],
+    [
+     "jerome",
+     "pete"
+    ],
+    [
+     "steve",
+     "jerome"
+    ],
+    [
+     "fred"
+    ],
+    [
+     "fred",
+     "loc"
+    ]
+   ],
+   "intro": [
+    "MONDAY NIGHT. 10:00 PM. Clocked in.",
+    "MR. DEE (on the phone): \"Somebody been messing with stores on this block. Nobody runs up in mine. Hold it down til 6.\"",
+    "Shelves, coolers and the hot dog roller restock every hour. Sparkles show what's ready. Walk up and press A.",
+    "You can step out to the lot, the alley and Florence Ave. The night crew is out there too. Register = save."
+   ],
+   "bossIn": [
+    "*BOOM-BOOM* ...a candy-paint lowrider pulls up out front.",
+    "The hydraulics drop. The door chimes.",
+    "BIG MONEY MARCUS: \"Heard you been knocking out my whole crew all night.\"",
+    "BIG MONEY MARCUS: \"Store is under new management.\"",
+    "JAMEKAS: \"Nah. We closed.\""
+   ],
+   "out": [
+    "BIG MONEY MARCUS: \"Man... you don't even know what this is about.\"",
+    "MARCUS: \"Somebody paying good money to run y'all off Florence. Ain't personal.\"",
+    "Marcus limps out to the lowrider and peels off."
+   ]
+  },
+  {
+   "day": "TUESDAY",
+   "d3": "TUE",
+   "t": "New Hire",
+   "boss": [
+    "lou",
+    "bucket"
+   ],
+   "pool": [
+    [
+     "bucket",
+     "tank"
+    ],
+    [
+     "dice",
+     "bucket"
+    ],
+    [
+     "roller",
+     "roller"
+    ],
+    [
+     "tank",
+     "pete"
+    ],
+    [
+     "dice",
+     "loc",
+     "bucket"
+    ],
+    [
+     "fred",
+     "roller"
+    ],
+    [
+     "tank",
+     "tank"
+    ],
+    [
+     "steve",
+     "dice",
+     "jerome"
+    ],
+    [
+     "bucket",
+     "bucket",
+     "roller"
+    ]
+   ],
+   "intro": [
+    "TUESDAY NIGHT. 10:00 PM.",
+    "KEISHA: \"First shift. Don't make me use my CPR training.\"",
+    "JAMEKAS: \"No promises.\""
+   ],
+   "bossIn": [
+    "*hydraulics hissing* A lowrider three-wheels into the lot. On purpose.",
+    "LOWRIDER LOU: \"You the one that embarrassed my cousin Marcus?\"",
+    "LOWRIDER LOU: \"Family business, homie.\"",
+    "KEISHA: \"Sir, this is a corner store.\""
+   ],
+   "out": [
+    "Lou drops something on his way out. A pager.",
+    "One message on it: \"FLORENCE BLOCK. CLEAR BY FRIDAY. -V.S.\"",
+    "JAMEKAS: \"V.S.?\""
+   ]
+  },
+  {
+   "day": "WEDNESDAY",
+   "d3": "WED",
+   "t": "Lights Out",
+   "dark": 1,
+   "boss": [
+    "deacon",
+    "mask"
+   ],
+   "pool": [
+    [
+     "mask",
+     "mask"
+    ],
+    [
+     "chain",
+     "mask"
+    ],
+    [
+     "brick",
+     "chain"
+    ],
+    [
+     "mask",
+     "brick",
+     "loc"
+    ],
+    [
+     "tank",
+     "chain"
+    ],
+    [
+     "chain",
+     "chain",
+     "mask"
+    ],
+    [
+     "brick",
+     "brick"
+    ],
+    [
+     "mask",
+     "dice",
+     "mask"
+    ]
+   ],
+   "intro": [
+    "WEDNESDAY NIGHT. 10:00 PM.",
+    "*CLUNK* The whole block goes dark. Somebody cut the power.",
+    "KEISHA: \"Breaker's busted. We're doing this by flashlight.\"",
+    "JAMEKAS: \"Store's still open.\""
+   ],
+   "bossIn": [
+    "Footsteps. Heavy ones. A huge shadow fills the doorway.",
+    "DEACON: \"Child. I cut your lights so you could see the truth.\"",
+    "DEACON: \"Sell. The. Store.\"",
+    "KEISHA: \"Did he just call you child?\""
+   ],
+   "out": [
+    "DEACON: \"Sinclair pays cash. Big cash. And when folks still don't sell...\"",
+    "DEACON: \"...he sends the Collector.\"",
+    "The lights flicker back on at sunrise."
+   ]
+  },
+  {
+   "day": "THURSDAY",
+   "d3": "THU",
+   "t": "The Collector",
+   "boss": [
+    "collector",
+    "goon"
+   ],
+   "pool": [
+    [
+     "repo",
+     "goon"
+    ],
+    [
+     "clip",
+     "goon"
+    ],
+    [
+     "goon",
+     "goon",
+     "repo"
+    ],
+    [
+     "clip",
+     "repo"
+    ],
+    [
+     "bounce",
+     "clip"
+    ],
+    [
+     "bounce",
+     "goon",
+     "goon"
+    ],
+    [
+     "repo",
+     "repo",
+     "clip"
+    ]
+   ],
+   "intro": [
+    "THURSDAY NIGHT. 10:00 PM.",
+    "Men in suits keep walking past the window. Taking notes.",
+    "KEISHA: \"Repo men? At midnight?\"",
+    "JAMEKAS: \"Ain't nothing in here to repo but hot dogs.\""
+   ],
+   "bossIn": [
+    "A black town car parks across two spaces.",
+    "THE COLLECTOR: \"Mr. Sinclair's offer expires at sunrise.\"",
+    "THE COLLECTOR: \"After that, the price goes down. Way down.\"",
+    "JAMEKAS: \"We closed.\"",
+    "THE COLLECTOR: \"Your sign says 24 hours.\""
+   ],
+   "out": [
+    "The Collector drops his briefcase and runs.",
+    "Inside: payroll for every crew that hit Florence Ave. Signed by Vance Sinclair.",
+    "KEISHA: \"Jamekas. This is evidence.\""
+   ]
+  },
+  {
+   "day": "FRIDAY",
+   "d3": "FRI",
+   "t": "Last Call",
+   "boss": [
+    "sinclair",
+    "sec",
+    "sec"
+   ],
+   "pool": [
+    [
+     "sec",
+     "sec"
+    ],
+    [
+     "sec",
+     "bounce",
+     "clip"
+    ],
+    [
+     "repo",
+     "sec",
+     "chain"
+    ],
+    [
+     "mask",
+     "sec",
+     "dice"
+    ],
+    [
+     "bounce",
+     "bounce"
+    ],
+    [
+     "sec",
+     "sec",
+     "goon"
+    ],
+    [
+     "tank",
+     "sec",
+     "brick"
+    ]
+   ],
+   "intro": [
+    "FRIDAY NIGHT. 10:00 PM. LAST CALL.",
+    "MR. DEE (phone): \"Smitty's cousin from the paper is coming at 6 AM for the briefcase and Marcus's pages. Hold it down.\"",
+    "Every crew Sinclair has left is rolling up Florence Ave tonight.",
+    "KEISHA: \"Whatever happens, that briefcase stays locked in the back.\"",
+    "JAMEKAS: \"Hold it down til 6.\""
+   ],
+   "bossIn": [
+    "A white limo. On Florence. At 5 AM.",
+    "VANCE SINCLAIR: \"You know what this corner is worth? More than your whole life.\"",
+    "VANCE SINCLAIR: \"I'll take the briefcase. And the deed.\"",
+    "JAMEKAS: \"It's a hot dog roller and a slushie machine, man.\"",
+    "JAMEKAS: \"And it's ours.\""
+   ],
+   "out": [
+    "Sirens. Camera flashes. The reporter got everything.",
+    "Vance Sinclair gets walked out of JAMECA-MART in handcuffs."
+   ]
+  }
+ ],
+ "DAYDEF": [
+  {
+   "start": [
+    "ave",
+    2,
+    5,
+    "right"
+   ],
+   "lines": [
+    "SOUTH CENTRAL, LOS ANGELES. 1994.",
+    "MONDAY. 9:30 PM. Florence Ave.",
+    "JAMEKAS: \"Five more shifts and that SP-1200 in Benny's window is mine.\"",
+    "Shift starts at 10. JAMECA-MART is down the block, east on Florence. D-pad to walk, A to talk."
+   ],
+   "obj": [
+    [
+     "arrive",
+     "Get to work: JAMECA-MART (walk east)"
+    ]
+   ]
+  },
+  {
+   "start": [
+    "store",
+    9,
+    11,
+    "up"
+   ],
+   "cash": 100,
+   "lines": [
+    "TUESDAY MORNING. JAMECA-MART.",
+    "MR. DEE: \"Paid to run us off? By WHO?\"",
+    "MR. DEE: \"Forget it. I'm not leaving you up here alone. I hired help. Keisha.\"",
+    "MR. DEE: \"She's at the Swap Meet getting scrubs. Go meet her. Bus stop's on Florence, east end.\"",
+    "MR. DEE: \"And here. Night shift bonus.\" (+$100)",
+    "Days are free time. Explore, shop at the Swap Meet, hit the alley. Talk to Mr. Dee when you're ready to clock in."
+   ],
+   "obj": [
+    [
+     "keisha",
+     "Meet Keisha at the Swap Meet (bus stop, east Florence)"
+    ]
+   ]
+  },
+  {
+   "start": [
+    "store",
+    9,
+    11,
+    "up"
+   ],
+   "lines": [
+    "WEDNESDAY MORNING.",
+    "JAMEKAS stares at Lou's pager. \"CLEAR BY FRIDAY. -V.S.\"",
+    "KEISHA: \"Walt knows everybody on this block. Ask him. He's always on his porch.\""
+   ],
+   "obj": [
+    [
+     "walt",
+     "Show Walt the pager (his porch, west Florence)"
+    ]
+   ]
+  },
+  {
+   "start": [
+    "store",
+    9,
+    11,
+    "up"
+   ],
+   "lines": [
+    "THURSDAY MORNING.",
+    "A letter is taped to the door. SINCLAIR DEVELOPMENT. A cash offer for the store.",
+    "MR. DEE: \"I told him where he could put his offer.\"",
+    "KEISHA: \"Deacon said Sinclair sends a 'Collector.' Somebody on Florence had to see him.\""
+   ],
+   "obj": [
+    [
+     "rosa",
+     "Ask Tia Rosa (taco truck) about the town car"
+    ],
+    [
+     "benny",
+     "Ask Benny at the pawn shop"
+    ]
+   ]
+  },
+  {
+   "start": [
+    "store",
+    9,
+    11,
+    "up"
+   ],
+   "lines": [
+    "FRIDAY MORNING.",
+    "Jamekas's pager goes off. 911. A number he doesn't know.",
+    "It's Big Money Marcus. \"Meet me at the park. Come alone. Or don't, whatever.\""
+   ],
+   "obj": [
+    [
+     "marcus",
+     "Meet Marcus at Florence Park (east end)"
+    ]
+   ]
+  }
+ ],
+ "ENDING": [
+  "SATURDAY. 6:00 AM. The sun comes up over the 110.",
+  "MR. DEE: \"Night manager. Raise starts Monday. Don't argue.\"",
+  "KEISHA passed her boards that summer. She still picks up Friday nights.",
+  "WALT: \"Told you. Some stores you just don't sell.\"",
+  "THE END."
+ ],
+ "KEI_MEET": [
+  "KEISHA: \"You Jamekas? Mr. Dee said you fight people with a mop.\"",
+  "KEISHA: \"Nursing school by day, night shift by night. If you bleed, I got you.\"",
+  "KEISHA: \"If you bleed on my scrubs, we got a problem.\"",
+  "KEISHA joined the party! She heals, buffs, and talks people down. Rudely."
+ ],
+ "WALT_PAGER": [
+  "You show Walt the pager.",
+  "WALT: \"V.S. ...That's Vance Sinclair. Developer. Wants a strip mall on this whole block.\"",
+  "WALT: \"Laundromat sold last month. Barbershop too. Both had trouble at night first.\"",
+  "WALT: \"Ask Smitty. He took Sinclair's check after the third break-in.\""
+ ],
+ "BENNY_TIP": [
+  "BENNY: \"Guy in a fedora came in last week. Pawned a gold watch.\"",
+  "BENNY: \"Left his business card by mistake. THE COLLECTOR, Sinclair Development. Cute.\""
+ ],
+ "ROSA_TIP": [
+  "TIA ROSA: \"A black town car. Every night this week. Plates say SINCLR 1.\"",
+  "TIA ROSA: \"He parks in front of my truck like he owns the street. He don't even buy tacos.\""
+ ],
+ "MARCUS_PARK": [
+  "MARCUS: \"Sinclair stiffed my whole crew. Didn't pay nobody.\"",
+  "MARCUS: \"Here. Every page he ever sent me. Take him down.\" (Got 3 Nuked Burritos)",
+  "MARCUS: \"If a white limo shows up tonight... that's him. He don't send nobody for the last job.\""
+ ]
+}

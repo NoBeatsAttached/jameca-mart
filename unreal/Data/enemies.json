@@ -1,0 +1,856 @@
+{
+ "EN": {
+  "pete": {
+   "n": "Pager Pete",
+   "sh": "PETE",
+   "f": [
+    0.9,
+    0.85,
+    0.8,
+    1,
+    1
+   ],
+   "mv": [
+    [
+     "Shove",
+     1,
+     3
+    ],
+    [
+     "Pager toss",
+     1.35,
+     1
+    ]
+   ],
+   "pal": {
+    "c": "#1d1d22",
+    "s": "#6b3f2a",
+    "j": "#dcd6c8",
+    "J": "#b0aa9b",
+    "t": "#dcd6c8",
+    "g": "#dcd6c8",
+    "p": "#a8946a",
+    "b": "#efefef"
+   }
+  },
+  "steve": {
+   "n": "Starter Jacket Steve",
+   "sh": "STEVE",
+   "f": [
+    1.1,
+    1,
+    1,
+    1.1,
+    1.1
+   ],
+   "mv": [
+    [
+     "Haymaker",
+     1.4,
+     1
+    ],
+    [
+     "Jab",
+     1,
+     2
+    ]
+   ],
+   "pal": {
+    "c": "#3c1d63",
+    "s": "#8a5a3c",
+    "j": "#5b2d91",
+    "J": "#3c1d63",
+    "t": "#f2c230",
+    "g": "#f2c230",
+    "p": "#1c1c24",
+    "b": "#111"
+   }
+  },
+  "jerome": {
+   "n": "Jheri Curl Jerome",
+   "sh": "JEROME",
+   "f": [
+    1,
+    0.95,
+    0.9,
+    1.1,
+    1.3
+   ],
+   "mv": [
+    [
+     "Swipe",
+     1,
+     1,
+     "steal"
+    ],
+    [
+     "Activator splash",
+     1.15,
+     2
+    ],
+    [
+     "Backhand",
+     1,
+     2
+    ]
+   ],
+   "ov": "curl",
+   "pal": {
+    "c": "#0c0a0a",
+    "C": "#6a5868",
+    "s": "#5a3322",
+    "j": "#2e6d4e",
+    "J": "#1f4a35",
+    "t": "#efefef",
+    "g": "#e6b422",
+    "p": "#2e6d4e",
+    "b": "#f4f4f4"
+   }
+  },
+  "loc": {
+   "n": "Lil Loc",
+   "sh": "LIL LOC",
+   "f": [
+    0.8,
+    0.7,
+    0.8,
+    1,
+    0.9
+   ],
+   "twice": 1,
+   "mv": [
+    [
+     "Quick jab",
+     1,
+     1
+    ]
+   ],
+   "pal": {
+    "c": "#151515",
+    "s": "#a06a46",
+    "j": "#1b1b1f",
+    "J": "#000",
+    "t": "#2c2c33",
+    "g": "#c8c8d0",
+    "p": "#8d7e5a",
+    "b": "#2a2a2a"
+   }
+  },
+  "fred": {
+   "n": "Flannel Freddie",
+   "sh": "FREDDIE",
+   "f": [
+    1.6,
+    1.1,
+    1.3,
+    1.5,
+    1.4
+   ],
+   "mv": [
+    [
+     "Bear hug",
+     1.3,
+     1
+    ],
+    [
+     "Headbutt",
+     1.1,
+     2
+    ]
+   ],
+   "pal": {
+    "c": "#1a1a1a",
+    "s": "#4a2c1e",
+    "j": [
+     "#6a6a78",
+     "#2a2a33"
+    ],
+    "J": [
+     "#4a4a55",
+     "#1a1a22"
+    ],
+    "t": "#eee",
+    "g": "#eee",
+    "p": "#1f2433",
+    "b": "#111"
+   }
+  },
+  "bucket": {
+   "n": "Bucket Hat Bobby",
+   "sh": "BOBBY",
+   "f": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "mv": [
+    [
+     "Talks trash",
+     0.5,
+     1,
+     "weak"
+    ],
+    [
+     "Hat smack",
+     1.1,
+     3
+    ]
+   ],
+   "ov": "bucket",
+   "pal": {
+    "c": "#d8c27a",
+    "s": "#7a4a30",
+    "j": "#3a7a3a",
+    "J": "#2a5a2a",
+    "t": "#eee",
+    "g": "#e6b422",
+    "p": "#222",
+    "b": "#ddd"
+   }
+  },
+  "tank": {
+   "n": "Tank Top Tony",
+   "sh": "TONY",
+   "f": [
+    1.5,
+    1.15,
+    1.1,
+    1.4,
+    1.2
+   ],
+   "mv": [
+    [
+     "Clothesline",
+     1.3,
+     2
+    ],
+    [
+     "Body slam",
+     1.5,
+     1
+    ]
+   ],
+   "pal": {
+    "c": "#5a3322",
+    "s": "#5a3322",
+    "j": "#5a3322",
+    "J": "#4a2a1a",
+    "t": "#f2f2f2",
+    "g": "#ffd23f",
+    "p": "#3a3a48",
+    "b": "#111"
+   }
+  },
+  "roller": {
+   "n": "Roller Rhonda",
+   "sh": "RHONDA",
+   "f": [
+    0.9,
+    0.8,
+    0.8,
+    1.1,
+    1
+   ],
+   "twice": 1,
+   "mv": [
+    [
+     "Skate-by kick",
+     1,
+     1
+    ]
+   ],
+   "ov": "puffs",
+   "pal": {
+    "c": "#1a1010",
+    "s": "#8a5a3c",
+    "j": "#e05aa0",
+    "J": "#b0407a",
+    "t": "#fff",
+    "g": "#ffd23f",
+    "p": "#3c7be0",
+    "b": "#fff"
+   }
+  },
+  "dice": {
+   "n": "Dice Game Darnell",
+   "sh": "DARNELL",
+   "f": [
+    1,
+    1,
+    0.9,
+    1.1,
+    1.6
+   ],
+   "mv": [
+    [
+     "Rolls the dice",
+     1,
+     1,
+     "dice"
+    ]
+   ],
+   "pal": {
+    "c": "#f2f2f2",
+    "s": "#6b3f2a",
+    "j": "#7a4a2a",
+    "J": "#5a3420",
+    "t": "#f2c230",
+    "g": "#ffd23f",
+    "p": "#2a2a2a",
+    "b": "#7a4a2a"
+   }
+  },
+  "mask": {
+   "n": "Blackout Bandit",
+   "sh": "BANDIT",
+   "f": [
+    1,
+    1.05,
+    1,
+    1.1,
+    1.2
+   ],
+   "mv": [
+    [
+     "Sneak attack",
+     1.3,
+     2
+    ],
+    [
+     "Snatch",
+     1,
+     1,
+     "steal"
+    ]
+   ],
+   "ov": "mask",
+   "pal": {
+    "c": "#1b1b1f",
+    "e": "#fff",
+    "s": "#1b1b1f",
+    "j": "#2a2a30",
+    "J": "#151518",
+    "t": "#2a2a30",
+    "g": "#2a2a30",
+    "p": "#1f2433",
+    "b": "#111"
+   }
+  },
+  "chain": {
+   "n": "Bike Chain Calvin",
+   "sh": "CALVIN",
+   "f": [
+    1.1,
+    1.05,
+    1,
+    1.2,
+    1.1
+   ],
+   "mv": [
+    [
+     "Chain whip",
+     0.8,
+     1,
+     "all"
+    ],
+    [
+     "Elbow",
+     1.1,
+     2
+    ]
+   ],
+   "pal": {
+    "c": "#2a2a2a",
+    "s": "#6b3f2a",
+    "j": "#c8c8d0",
+    "J": "#9a9aa6",
+    "t": "#c8c8d0",
+    "g": "#888",
+    "p": "#2a2a2a",
+    "b": "#eee"
+   }
+  },
+  "brick": {
+   "n": "Brick Brandon",
+   "sh": "BRANDON",
+   "f": [
+    1.2,
+    1.15,
+    1.1,
+    1.2,
+    1.1
+   ],
+   "mv": [
+    [
+     "Brick toss",
+     1.5,
+     1
+    ],
+    [
+     "Shove",
+     1,
+     2
+    ]
+   ],
+   "pal": {
+    "c": "#3a2a1a",
+    "s": "#4a2c1e",
+    "j": "#a0522d",
+    "J": "#7a3a1d",
+    "t": "#222",
+    "g": "#222",
+    "p": "#5a4a3a",
+    "b": "#222"
+   }
+  },
+  "repo": {
+   "n": "Repo Ray",
+   "sh": "REPO RAY",
+   "f": [
+    1.2,
+    1,
+    1.2,
+    1.2,
+    1.4
+   ],
+   "mv": [
+    [
+     "Repossess",
+     1,
+     1,
+     "steal"
+    ],
+    [
+     "Tow hook",
+     1.2,
+     2
+    ]
+   ],
+   "pal": {
+    "c": "#444",
+    "s": "#8a5a3c",
+    "j": "#6a6a50",
+    "J": "#4a4a38",
+    "t": "#6a6a50",
+    "g": "#ddd",
+    "p": "#6a6a50",
+    "b": "#222"
+   }
+  },
+  "clip": {
+   "n": "Clipboard Clyde",
+   "sh": "CLYDE",
+   "f": [
+    1,
+    0.9,
+    1,
+    1.2,
+    1.5
+   ],
+   "mv": [
+    [
+     "Zoning violation",
+     0.5,
+     1,
+     "weak"
+    ],
+    [
+     "Paper cut",
+     0.9,
+     2
+    ]
+   ],
+   "ov": "slick",
+   "pal": {
+    "c": "#c9a06a",
+    "s": "#e0b08a",
+    "j": "#8a8a96",
+    "J": "#6a6a76",
+    "t": "#fff",
+    "g": "#2a6db0",
+    "p": "#6a6a76",
+    "b": "#3a2a1a"
+   }
+  },
+  "goon": {
+   "n": "Hired Goon",
+   "sh": "GOON",
+   "f": [
+    1.3,
+    1.1,
+    1.2,
+    1.2,
+    1.2
+   ],
+   "mv": [
+    [
+     "Brass knuckles",
+     1.2,
+     2
+    ],
+    [
+     "Kick",
+     1,
+     2
+    ]
+   ],
+   "ov": "shades",
+   "pal": {
+    "c": "#111",
+    "s": "#7a4a30",
+    "j": "#111",
+    "J": "#000",
+    "t": "#fff",
+    "g": "#111",
+    "p": "#111",
+    "b": "#111"
+   }
+  },
+  "bounce": {
+   "n": "Bouncer Big Earl",
+   "sh": "BIG EARL",
+   "f": [
+    1.8,
+    1.2,
+    1.4,
+    1.6,
+    1.4
+   ],
+   "mv": [
+    [
+     "Chokeslam",
+     1.5,
+     1
+    ],
+    [
+     "Shove",
+     1,
+     2
+    ]
+   ],
+   "pal": {
+    "c": "#3a2216",
+    "s": "#3a2216",
+    "j": "#222",
+    "J": "#111",
+    "t": "#222",
+    "g": "#ffd23f",
+    "p": "#222",
+    "b": "#111"
+   }
+  },
+  "sec": {
+   "n": "Sinclair Security",
+   "sh": "SECURITY",
+   "f": [
+    1.4,
+    1.15,
+    1.4,
+    1.4,
+    1.4
+   ],
+   "mv": [
+    [
+     "Nightstick",
+     1.2,
+     2
+    ],
+    [
+     "Pepper spray",
+     0.5,
+     1,
+     "weak"
+    ]
+   ],
+   "pal": {
+    "c": "#1f2a44",
+    "s": "#5a3322",
+    "j": "#2a3a5a",
+    "J": "#1a2640",
+    "t": "#c9c9c9",
+    "g": "#ffd23f",
+    "p": "#1a2640",
+    "b": "#111"
+   }
+  },
+  "marcus": {
+   "n": "Big Money Marcus",
+   "sh": "MARCUS",
+   "boss": 1,
+   "f": [
+    3,
+    0.85,
+    0.9,
+    6,
+    20
+   ],
+   "mv": [
+    [
+     "Gold chain swing",
+     1.1,
+     3
+    ],
+    [
+     "Hydraulic stomp",
+     1.35,
+     1
+    ]
+   ],
+   "ov": "shades",
+   "summon": [
+    "pete",
+    1
+   ],
+   "heal": 1,
+   "pal": {
+    "c": "#f3efe2",
+    "s": "#5a3322",
+    "j": "#f3efe2",
+    "J": "#c9c3b0",
+    "t": "#7a1fa0",
+    "g": "#ffd23f",
+    "p": "#f3efe2",
+    "b": "#7a1fa0"
+   }
+  },
+  "lou": {
+   "n": "Lowrider Lou",
+   "sh": "LOU",
+   "boss": 1,
+   "f": [
+    5,
+    1.1,
+    1.1,
+    7,
+    22
+   ],
+   "mv": [
+    [
+     "Three-wheel motion",
+     0.9,
+     2,
+     "all"
+    ],
+    [
+     "Hydraulic bounce",
+     1.5,
+     2
+    ],
+    [
+     "Switch hitter",
+     1.1,
+     2
+    ]
+   ],
+   "summon": [
+    "bucket",
+    1
+   ],
+   "heal": 1,
+   "pal": {
+    "c": "#6a1fc4",
+    "s": "#7a4a30",
+    "j": "#111",
+    "J": "#000",
+    "t": "#fff",
+    "g": "#ffd23f",
+    "p": "#c9a06a",
+    "b": "#fff"
+   }
+  },
+  "deacon": {
+   "n": "Deacon",
+   "sh": "DEACON",
+   "boss": 1,
+   "f": [
+    5.8,
+    1.15,
+    1.3,
+    8,
+    24
+   ],
+   "mv": [
+    [
+     "Fire and brimstone",
+     0.95,
+     2,
+     "all"
+    ],
+    [
+     "Laying on of hands",
+     1.45,
+     2
+    ],
+    [
+     "Sermon",
+     0.5,
+     1,
+     "weak"
+    ]
+   ],
+   "summon": [
+    "mask",
+    1
+   ],
+   "heal": 2,
+   "pal": {
+    "c": "#4a2c1e",
+    "s": "#4a2c1e",
+    "j": "#3a1a2a",
+    "J": "#2a1020",
+    "t": "#fff",
+    "g": "#ffd23f",
+    "p": "#2a1020",
+    "b": "#111"
+   }
+  },
+  "collector": {
+   "n": "The Collector",
+   "sh": "COLLECTOR",
+   "boss": 1,
+   "f": [
+    6.3,
+    1.15,
+    1.35,
+    9,
+    26
+   ],
+   "mv": [
+    [
+     "Collect",
+     1.1,
+     1,
+     "steal"
+    ],
+    [
+     "Briefcase swing",
+     1.4,
+     2
+    ],
+    [
+     "Final notice",
+     1,
+     2,
+     "all"
+    ]
+   ],
+   "ov": "fedora",
+   "summon": [
+    "goon",
+    2
+   ],
+   "heal": 1,
+   "pal": {
+    "c": "#2a2a2a",
+    "s": "#8a5a3c",
+    "j": [
+     "#3a3a3a",
+     "#4a4a4a"
+    ],
+    "J": "#222",
+    "t": "#fff",
+    "g": "#7a1f1f",
+    "p": "#3a3a3a",
+    "b": "#000"
+   }
+  },
+  "sinclair": {
+   "n": "Vance Sinclair",
+   "sh": "SINCLAIR",
+   "boss": 1,
+   "f": [
+    6.5,
+    1.2,
+    1.4,
+    12,
+    40
+   ],
+   "mv": [
+    [
+     "Hostile takeover",
+     1.5,
+     2
+    ],
+    [
+     "Checkbook slap",
+     1.1,
+     2
+    ],
+    [
+     "Lawsuit",
+     0.5,
+     1,
+     "weak"
+    ]
+   ],
+   "ov": "slick",
+   "summon": [
+    "sec",
+    1
+   ],
+   "heal": 1,
+   "phase2": 1,
+   "pal": {
+    "c": "#c9b07a",
+    "s": "#e8c09a",
+    "j": "#e8e0cc",
+    "J": "#c8c0a8",
+    "t": "#7a9ad0",
+    "g": "#b02040",
+    "p": "#e8e0cc",
+    "b": "#5a3a22"
+   }
+  }
+ },
+ "ARMS": [
+  {
+   "t": "bat",
+   "n": "Louisville Bat",
+   "mv": "Bat swing"
+  },
+  {
+   "t": "chain",
+   "n": "Bike Chain",
+   "mv": "Chain whip"
+  },
+  {
+   "t": "brick",
+   "n": "Brick",
+   "mv": "Brick to the dome"
+  },
+  {
+   "t": "crow",
+   "n": "Rusty Crowbar",
+   "mv": "Crowbar swing"
+  },
+  {
+   "t": "knife",
+   "n": "Switchblade",
+   "mv": "Switchblade slash"
+  },
+  {
+   "t": "knux",
+   "n": "Brass Knuckles",
+   "mv": "Brass knuckle hook"
+  },
+  {
+   "t": "plank",
+   "n": "2x4 w/ Nails",
+   "mv": "2x4 swing"
+  },
+  {
+   "t": "chucks",
+   "n": "Nunchucks",
+   "mv": "Nunchuck flurry"
+  }
+ ],
+ "ARMBASE": [
+  7,
+  13,
+  20,
+  28,
+  36
+ ]
+}

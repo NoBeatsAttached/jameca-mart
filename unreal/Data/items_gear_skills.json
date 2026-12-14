@@ -1,0 +1,404 @@
+{
+ "IT": {
+  "chips": {
+   "n": "Flamin' Chips",
+   "d": "Heal 25% HP",
+   "hp": 0.25,
+   "c": 12
+  },
+  "hotdog": {
+   "n": "Roller Hot Dog",
+   "d": "Heal 40% HP",
+   "hp": 0.4,
+   "c": 20
+  },
+  "burrito": {
+   "n": "Nuked Burrito",
+   "d": "Heal 80% HP",
+   "hp": 0.8,
+   "c": 60
+  },
+  "soda": {
+   "n": "Grape Soda",
+   "d": "Restore 30% MP",
+   "mp": 0.3,
+   "c": 30
+  },
+  "slushie": {
+   "n": "Slushie",
+   "d": "30% HP + 20% MP",
+   "hp": 0.3,
+   "mp": 0.2,
+   "c": 45
+  },
+  "spray": {
+   "n": "Pepper Spray",
+   "d": "Big damage. Ignores DEF.",
+   "bat": 1,
+   "tgt": 1,
+   "c": 40
+  },
+  "scratch": {
+   "n": "Scratcher",
+   "d": "Feelin lucky?",
+   "bat": 1,
+   "c": 15
+  },
+  "taco": {
+   "n": "Al Pastor Taco",
+   "d": "Heal 50% HP",
+   "hp": 0.5,
+   "c": 25
+  },
+  "horch": {
+   "n": "Horchata",
+   "d": "Restore 45% MP",
+   "mp": 0.45,
+   "c": 35
+  },
+  "plate": {
+   "n": "Carne Asada Plate",
+   "d": "Heal the whole party 60%",
+   "hp": 0.6,
+   "party": 1,
+   "c": 80
+  }
+ },
+ "GEAR": {
+  "jw": [
+   [
+    "Mop",
+    0,
+    0
+   ],
+   [
+    "Push Broom",
+    5,
+    100
+   ],
+   [
+    "Aluminum Bat",
+    12,
+    300
+   ],
+   [
+    "Crowbar",
+    20,
+    650
+   ],
+   [
+    "Tire Iron",
+    28,
+    1100
+   ]
+  ],
+  "ja": [
+   [
+    "Store Vest",
+    0,
+    0
+   ],
+   [
+    "Flannel",
+    4,
+    80
+   ],
+   [
+    "Starter Jacket",
+    9,
+    250
+   ],
+   [
+    "Leather Jacket",
+    15,
+    550
+   ],
+   [
+    "Kevlar Vest",
+    22,
+    950
+   ]
+  ],
+  "kw": [
+   [
+    "Bare Hands",
+    0,
+    0
+   ],
+   [
+    "Umbrella",
+    4,
+    90
+   ],
+   [
+    "Curling Iron",
+    10,
+    280
+   ],
+   [
+    "Purse w/ a Brick",
+    18,
+    600
+   ],
+   [
+    "Stun Gun",
+    26,
+    1000
+   ]
+  ],
+  "ka": [
+   [
+    "Scrubs",
+    0,
+    0
+   ],
+   [
+    "Windbreaker",
+    4,
+    80
+   ],
+   [
+    "Bomber Jacket",
+    9,
+    240
+   ],
+   [
+    "Puffer Coat",
+    15,
+    520
+   ],
+   [
+    "Pleather Trench",
+    22,
+    900
+   ]
+  ]
+ },
+ "GEARN": {
+  "jw": "JAMEKAS WEAPON",
+  "ja": "JAMEKAS ARMOR",
+  "kw": "KEISHA WEAPON",
+  "ka": "KEISHA ARMOR"
+ },
+ "SK": {
+  "J": [
+   {
+    "id": "mop",
+    "n": "Mop Slap",
+    "mp": 3,
+    "lv": 1,
+    "tg": "en",
+    "d": "Big hit. 1.6x damage."
+   },
+   {
+    "id": "wet",
+    "n": "Wet Floor",
+    "mp": 4,
+    "lv": 2,
+    "tg": "en",
+    "d": "Light hit. Might trip him."
+   },
+   {
+    "id": "cof",
+    "n": "Hot Coffee",
+    "mp": 6,
+    "lv": 3,
+    "tg": "en",
+    "d": "Hit + burn for 3 turns."
+   },
+   {
+    "id": "chk",
+    "n": "Price Check",
+    "mp": 4,
+    "lv": 4,
+    "tg": "en",
+    "d": "Cuts his DEF in half."
+   },
+   {
+    "id": "jam",
+    "n": "Slow Jam",
+    "mp": 8,
+    "lv": 5,
+    "d": "Boombox heals the party 30%."
+   },
+   {
+    "id": "box",
+    "n": "Boombox Blast",
+    "mp": 9,
+    "lv": 6,
+    "d": "Hits everybody."
+   },
+   {
+    "id": "mgr",
+    "n": "Call Manager",
+    "mp": 14,
+    "lv": 8,
+    "tg": "en",
+    "d": "Mr. Dee storms out. 3x hit."
+   },
+   {
+    "id": "pal",
+    "n": "Pallet Jack",
+    "mp": 16,
+    "lv": 12,
+    "tg": "en",
+    "d": "2.2x hit. Might knock him down."
+   },
+   {
+    "id": "cls",
+    "n": "Closing Time",
+    "mp": 22,
+    "lv": 18,
+    "d": "1.6x to everybody."
+   },
+   {
+    "id": "grv",
+    "n": "Graveyard Shift",
+    "mp": 32,
+    "lv": 24,
+    "tg": "en",
+    "d": "The big one. 4.5x."
+   },
+   {
+    "id": "flp",
+    "n": "Sample Flip",
+    "mp": 18,
+    "lv": 999,
+    "sp": 1,
+    "d": "SP-1200. Chop it up. 2.4x to everybody."
+   }
+  ],
+  "K": [
+   {
+    "id": "aid",
+    "n": "First Aid",
+    "mp": 4,
+    "lv": 1,
+    "tg": "al",
+    "d": "Heal one ally 45%."
+   },
+   {
+    "id": "cus",
+    "n": "Cuss Out",
+    "mp": 3,
+    "lv": 1,
+    "tg": "en",
+    "d": "Enemy ATK down for 3 turns."
+   },
+   {
+    "id": "pep",
+    "n": "Pep Talk",
+    "mp": 5,
+    "lv": 1,
+    "tg": "al",
+    "d": "Ally ATK up for 3 turns."
+   },
+   {
+    "id": "crl",
+    "n": "Curling Iron",
+    "mp": 6,
+    "lv": 1,
+    "tg": "en",
+    "d": "1.4x hit + burn."
+   },
+   {
+    "id": "cpr",
+    "n": "CPR",
+    "mp": 10,
+    "lv": 10,
+    "tg": "ko",
+    "d": "Revive a downed ally at 50%."
+   },
+   {
+    "id": "ngt",
+    "n": "Night Class",
+    "mp": 12,
+    "lv": 14,
+    "d": "Heal the party 35%."
+   }
+  ]
+ },
+ "XPT": [
+  0,
+  0,
+  32,
+  76,
+  132,
+  200,
+  280,
+  372,
+  476,
+  592,
+  720,
+  860,
+  1012,
+  1176,
+  1352,
+  1540,
+  1740,
+  1952,
+  2176,
+  2412,
+  2660,
+  2920,
+  3192,
+  3476,
+  3772,
+  4080,
+  4400,
+  4732,
+  5076,
+  5432,
+  5800,
+  6180,
+  6572,
+  6976,
+  7392,
+  7820,
+  8260,
+  8712,
+  9176,
+  9652,
+  10140,
+  10640,
+  11152,
+  11676,
+  12212,
+  12760,
+  13320,
+  13892,
+  14476,
+  15072,
+  15680,
+  16300,
+  16932,
+  17576,
+  18232,
+  18900,
+  19580,
+  20272,
+  20976,
+  21692,
+  22420,
+  23160,
+  23912,
+  24676,
+  25452,
+  26240,
+  27040,
+  27852,
+  28676,
+  29512,
+  30360,
+  31220,
+  32092,
+  32976,
+  33872,
+  34780,
+  35700,
+  36632,
+  37576,
+  38532,
+  39500
+ ]
+}

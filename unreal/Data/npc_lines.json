@@ -1,0 +1,155 @@
+{
+ "WALT_L": [
+  [
+   "WALT: \"Coffee's burnt. Perfect. Like 1971.\"",
+   "WALT: \"When they come in loud, wet the floor. Works every time.\""
+  ],
+  [
+   "WALT: \"Who's the young lady? Smart one. Listen to her.\""
+  ],
+  [
+   "WALT: \"I drove the 111 bus for 30 years. Seen this block go dark before.\"",
+   "WALT: \"Light always comes back.\""
+  ],
+  [
+   "WALT: \"Men in suits do more damage than men with bats. Remember that.\""
+  ],
+  [
+   "WALT: \"Last night, huh? I'll be right here with my coffee.\""
+  ]
+ ],
+ "WALT_G": [
+  "soda",
+  "burrito",
+  "slushie",
+  "spray",
+  "burrito"
+ ],
+ "KEI_L": [
+  [],
+  [
+   "KEISHA: \"You really eat the roller hot dogs? Medically speaking... wow.\""
+  ],
+  [
+   "KEISHA: \"Anatomy final is tomorrow and I'm studying by flashlight. Love this job.\""
+  ],
+  [
+   "KEISHA: \"If they buy the store, they gotta buy me out too. And I'm expensive.\""
+  ],
+  [
+   "KEISHA: \"After tonight I'm sleeping for three days.\""
+  ]
+ ],
+ "WALT_D": [
+  [
+   "WALT: \"Evening, young man. Going to work? Watch yourself. Block's been funny lately.\""
+  ],
+  [
+   "WALT: \"Heard you had a night. Mop still in one piece?\""
+  ],
+  [
+   "WALT: \"Laundromat, barbershop... this block used to be something.\""
+  ],
+  [
+   "WALT: \"Men in suits do more damage than men with bats. Remember that.\""
+  ],
+  [
+   "WALT: \"Last night, huh? I'll be by at 5 with my coffee.\""
+  ]
+ ],
+ "SMITTY": [
+  [
+   "SMITTY: \"Thirty years I cut hair on this street. Sold it last month. Wasn't a choice.\""
+  ],
+  [
+   "SMITTY: \"Three break-ins in one month. Then a man in a cream suit shows up with a check. Funny timing.\""
+  ],
+  [
+   "SMITTY: \"Vance Sinclair. That's the name on the check. I still got the stub.\""
+  ],
+  [
+   "SMITTY: \"You get proof, I got a cousin at the newspaper.\""
+  ],
+  [
+   "SMITTY: \"My cousin's coming to your store at 6 AM. Don't let her down.\""
+  ]
+ ],
+ "PEDS": [
+  [
+   "LADY WITH A SHOPPING CART: \"Don't look at my cart.\""
+  ],
+  [
+   "DUDE WITH A BOOMBOX: \"This the new Dre. You ain't ready.\""
+  ],
+  [
+   "MAILMAN: \"Third SOLD sign on this block. Who's buying all this?\""
+  ],
+  [
+   "AUNTIE ON THE CORNER: \"Baby, you work at the store? Y'all still got the good chips?\""
+  ],
+  [
+   "KID ON A BIKE: \"Is it true you knocked out Big Money Marcus with a MOP?\""
+  ],
+  [
+   "OLD HEAD: \"Back in my day, this block had a movie theater. Now look.\""
+  ]
+ ],
+ "OUT_ENC": [
+  "Somebody steps out of the shadows.",
+  "Footsteps behind you...",
+  "\"Ay! You the clerk?\"",
+  "A car door slams. Here they come."
+ ],
+ "CUST": [
+  [
+   "A man buys one (1) lighter, stares at you, and leaves. Silence."
+  ],
+  [
+   "A lady pays for gas in all quarters. Tips you a few.",
+   "tip"
+  ],
+  [
+   "A kid asks if the slushie machine has \"the blue one.\" It does not."
+  ],
+  [
+   "A guy with a Jheri curl asks for \"the good activator.\" You point. He nods with respect."
+  ],
+  [
+   "A trucker buys six burritos and leaves you one.",
+   "burrito"
+  ],
+  [
+   "Two dudes argue Tupac vs Biggie for ten minutes. Nobody wins."
+  ],
+  [
+   "A lady asks you to hold her pager while she pumps gas. It goes off 14 times."
+  ],
+  [
+   "A regular wins $5 on a scratcher and splits it with you.",
+   "tip"
+  ],
+  [
+   "A dude tries to pay with a coupon from 1987. You let it slide."
+  ],
+  [
+   "Somebody's mom buys Flamin' Chips \"for the kids.\" Eats them in the car."
+  ],
+  [
+   "A guy asks for directions to the swap meet. Gives you a scratcher for your trouble.",
+   "scratch"
+  ],
+  [
+   "An ice cream truck driver buys a coffee. Says the block's been weird lately."
+  ],
+  [
+   "A man in a church suit buys a Grape Soda and gives you one too. \"Bless you, young man.\"",
+   "soda"
+  ]
+ ],
+ "PAYS": [
+  "(Jamekas drops a dollar in the register. Honest man.)",
+  "(Employee discount: 100%.)",
+  "(Mr. Dee will never know.)",
+  "(Put it on the tab.)"
+ ]
+}
